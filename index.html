@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WM Consultoría Alimentaria</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { 
+      margin:0; 
+      font-family:'Poppins',sans-serif; 
+      background:#0b0f1a; 
+      color:#fff; 
+      scroll-behavior: smooth;
+    }
+
+    /* HERO con parallax */
+    .hero {
+      position:relative;
+      text-align:center;
+      padding:150px 20px;
+      background: url('hero-bg.jpg') no-repeat center center/cover; /* fondo parallax */
+      background-attachment: fixed;
+      overflow:hidden;
+      color: #fff;
+    }
+
+    .hero::before{
+      content:"WM";
+      position:absolute;
+      font-size:280px;
+      color:rgba(255,255,255,0.03);
+      top:50%;
+      left:50%;
+      transform:translate(-50%,-50%);
+      font-weight:700;
+      z-index:0;
+    }
+
+    .hero img {
+      width:70%;
+      max-width:600px;
+      opacity:0.95;
+      animation:fadeIn 1.5s ease-in-out;
+      z-index:1;
+      position: relative;
+    }
+
+    .hero h1{
+      font-size:38px;
+      margin-top:20px;
+      z-index:1;
+      position:relative;
+      text-shadow: 0 2px 15px rgba(0,0,0,0.8);
+    }
+
+    .hero p{
+      margin-top:10px;
+      font-size:20px;
+      opacity:0.95;
+      z-index:1;
+      position:relative;
+      text-shadow: 0 2px 15px rgba(0,0,0,0.7);
+    }
+
+    /* Botón hero con glow */
+    .btn{
+      display:inline-block;
+      margin-top:30px;
+      padding:18px 40px;
+      background:linear-gradient(90deg,#00c853,#00e676);
+      color:#fff;
+      text-decoration:none;
+      border-radius:12px;
+      font-weight:700;
+      font-size:18px;
+      position:relative;
+      overflow:hidden;
+      transition:0.4s;
+    }
+
+    .btn:hover{
+      box-shadow: 0 0 20px #00ff8c, 0 0 40px #00ff8c;
+      transform: translateY(-3px);
+    }
+
+    /* Secciones */
+    .section{
+      padding:80px 20px;
+      text-align:center;
+    }
+
+    /* Cards con glow y animación */
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+
+    .card{
+      background:#111827;
+      padding:30px;
+      border-radius:20px;
+      box-shadow:0 0 20px rgba(0,0,0,0.3);
+      transition:0.5s;
+      opacity:0;
+      transform: translateY(30px);
+      animation: fadeInUp 0.8s forwards;
+    }
+
+    .card:nth-child(1){ animation-delay:0.2s; }
+    .card:nth-child(2){ animation-delay:0.4s; }
+    .card:nth-child(3){ animation-delay:0.6s; }
+    .card:nth-child(4){ animation-delay:0.8s; }
+
+    .card:hover{
+      transform:translateY(-8px);
+      box-shadow:0 15px 35px rgba(0,255,150,0.35);
+      border: 1px solid #00ff8c;
+    }
+
+    /* Lista animada elegante */
+    ul{
+      list-style:none;
+      padding:0;
+      text-align:left;
+      max-width:650px;
+      margin:25px auto;
+    }
+
+    ul li{
+      margin:14px 0;
+      font-size:17px;
+      position:relative;
+      opacity:0;
+      transform: translateX(-25px);
+      animation: fadeInLeft 0.6s forwards;
+    }
+
+    ul li:nth-child(1){ animation-delay:0.2s; }
+    ul li:nth-child(2){ animation-delay:0.4s; }
+    ul li:nth-child(3){ animation-delay:0.6s; }
+    ul li:nth-child(4){ animation-delay:0.8s; }
+    ul li:nth-child(5){ animation-delay:1s; }
+    ul li:nth-child(6){ animation-delay:1.2s; }
+
+    /* Footer elegante */
+    .footer{
+      background:#020617;
+      padding:50px 20px;
+      text-align:center;
+    }
+
+    /* Animaciones */
+    @keyframes fadeIn{
+      from{opacity:0; transform:translateY(-20px);} 
+      to{opacity:1; transform:translateY(0);} 
+    }
+
+    @keyframes fadeInUp{
+      to{opacity:1; transform: translateY(0);}
+    }
+
+    @keyframes fadeInLeft{
+      to{opacity:1; transform: translateX(0);}
+    }
+
+    /* Efecto hover sutil en links */
+    a:hover{
+      text-decoration:none;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- HERO con parallax -->
+  <section class="hero">
+    <img src="logo.png" alt="WM Logo">
+    <h1>WM Consultoría Alimentaria</h1>
+    <p>Especialistas en registros sanitarios sin observaciones y en el menor tiempo posible</p>
+    <a class="btn" href="https://wa.me/51948877723">Agenda tu Asesoría Profesional</a>
+  </section>
+
+  <!-- ¿Por qué elegirme? -->
+  <section class="section">
+    <h2>¿Por qué elegirme?</h2>
+    <ul>
+      <li>✔ Más de <strong>6 años de experiencia</strong> en trámites sanitarios</li>
+      <li>✔ <strong>Compromiso total con el cliente</strong> y resultados eficientes</li>
+      <li>✔ <strong>Soluciones y alternativas simples</strong> para tus necesidades</li>
+      <li>✔ <strong>Flexibilidad</strong> y adaptabilidad en cada proceso</li>
+      <li>✔ Evito observaciones y retrasos innecesarios</li>
+      <li>✔ Atención rápida y directa vía WhatsApp</li>
+    </ul>
+  </section>
+
+  <!-- Servicios -->
+  <section class="section">
+    <h2>Servicios</h2>
+    <div class="cards">
+      <div class="card">Registros sanitarios para productos nacionales e importados</div>
+      <div class="card"><strong>Análisis de muestras (agua, superficies, ambientes)</strong></div>
+      <div class="card"><strong>Análisis de desinfectantes</strong></div>
+      <div class="card">Etiquetado nutricional</div>
+    </div>
+  </section>
+
+  <!-- Qué incluye -->
+  <section class="section">
+    <h2>¿Qué incluye?</h2>
+    <ul>
+      <li>✔ Asesoría completa</li>
+      <li>✔ Coordinación con <strong>laboratorio acreditado ante INACAL</strong></li>
+      <li>✔ Seguimiento hasta obtener tu registro</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <section class="footer">
+    <p>Contáctame: wmosqueira@incerlab.com</p>
+    <a class="btn" href="https://wa.me/51948877723">Solicita tu Asesoría Premium</a>
+  </section>
+
+</body>
+</html>
